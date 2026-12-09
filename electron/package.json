@@ -5,6 +5,9 @@
   "author": "Graziano Mariella",
   "license": "MIT",
   "main": "main.js",
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
   "scripts": {
     "start": "electron .",
     "make": "electron-forge make",
@@ -16,11 +19,11 @@
     "@electron-forge/maker-rpm": "^8.0.1",
     "@electron-forge/maker-squirrel": "^8.0.1",
     "@electron-forge/maker-zip": "^8.0.1",
-    "electron": "^45.1.0"
+    "electron": "^45.5.0"
   },
   "overrides": {
-    "@electron/asar@4": {
-      "minimatch": "^11.0.4"
+    "@electron/rebuild@4": {
+      "node-gyp": "^13.2.0"
     }
   }
 }

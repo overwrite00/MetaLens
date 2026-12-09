@@ -151,7 +151,7 @@ sudo apt --fix-broken install   # Debian/Ubuntu, after a failed .deb install
 
 **Cause:** Wrong Python/Node version, or dependencies not installed in the right subfolder.
 
-**Solution:** Confirm Python 3.13 and Node.js 22.13+ (24 LTS recommended) per [REQUIREMENTS.md](./REQUIREMENTS.md), and re-run `pip install -r requirements.txt` / `npm install` in the exact folders shown above.
+**Solution:** Confirm Python 3.13 and a supported Node.js version from [REQUIREMENTS.md](./REQUIREMENTS.md), then re-run `pip install -r requirements.txt` / `npm install` in the exact folders shown above.
 
 ---
 
@@ -162,5 +162,5 @@ sudo apt --fix-broken install   # Debian/Ubuntu, after a failed .deb install
 
 ---
 
-*Last updated: 2026-11-02*
+*Last updated: 2026-12-09*
 *← [Requirements](./REQUIREMENTS.md) | [Usage →](./USAGE.md)*
