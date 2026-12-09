@@ -4,7 +4,7 @@
 
 # Test frameworks
 pytest==9.2.0
-pytest-asyncio==1.4.1
+pytest-asyncio==1.5.0
 httpx==0.29.0
 
 # Used only to generate sample files in tests/factories (the sidecar reads Office
