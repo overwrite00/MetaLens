@@ -364,7 +364,6 @@ jobs:
       contents: read
     env:
       ELECTRON_CACHE: ${{ github.workspace }}/.electron-cache
-      PATH: /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
     steps:
       - name: Install system dependencies
         run: dnf install -y git tar gzip xz which findutils rpm-build
@@ -380,6 +379,9 @@ jobs:
           node-version: '24'
           cache: npm
           cache-dependency-path: frontend/package-lock.json
+      - name: Restore container shell path
+        shell: /bin/sh -e {0}
+        run: echo "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" >> "$GITHUB_PATH"
       - name: Build React frontend
         run: |
           cd frontend
@@ -755,7 +757,6 @@ jobs:
       contents: read
     env:
       ELECTRON_CACHE: ${{ github.workspace }}/.electron-cache
-      PATH: /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
     steps:
       - name: Install system dependencies
         run: dnf install -y git tar gzip xz which findutils rpm-build
@@ -771,6 +772,9 @@ jobs:
           node-version: '24'
           cache: npm
           cache-dependency-path: frontend/package-lock.json
+      - name: Restore container shell path
+        shell: /bin/sh -e {0}
+        run: echo "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" >> "$GITHUB_PATH"
       - name: Build React frontend
         run: |
           cd frontend
