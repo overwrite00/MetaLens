@@ -263,7 +263,7 @@ jobs:
           python3 -m pip install uv==0.8.0
           uv python install 3.13
           uv venv --python 3.13 /opt/venv
-          echo "/opt/venv/bin" >> "$GITHUB_PATH"
+          echo "/opt/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" >> "$GITHUB_PATH"
           echo "VIRTUAL_ENV=/opt/venv" >> "$GITHUB_ENV"
       - name: Show toolchain
         run: |
@@ -650,7 +650,7 @@ jobs:
           python3 -m pip install uv==0.8.0
           uv python install 3.13
           uv venv --python 3.13 /opt/venv
-          echo "/opt/venv/bin" >> "$GITHUB_PATH"
+          echo "/opt/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" >> "$GITHUB_PATH"
           echo "VIRTUAL_ENV=/opt/venv" >> "$GITHUB_ENV"
       - name: Show toolchain
         run: |
