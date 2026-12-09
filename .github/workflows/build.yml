@@ -364,6 +364,7 @@ jobs:
       contents: read
     env:
       ELECTRON_CACHE: ${{ github.workspace }}/.electron-cache
+      PATH: /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
     steps:
       - name: Install system dependencies
         run: dnf install -y git tar gzip xz which findutils rpm-build
@@ -754,6 +755,7 @@ jobs:
       contents: read
     env:
       ELECTRON_CACHE: ${{ github.workspace }}/.electron-cache
+      PATH: /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
     steps:
       - name: Install system dependencies
         run: dnf install -y git tar gzip xz which findutils rpm-build
