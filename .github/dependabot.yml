@@ -27,10 +27,6 @@ updates:
       - dependencies
       - lang:javascript
     ignore:
-      # tar vulnerabilities - no upstream fix available
-      # These are false positives for a desktop app: hardlink traversal/symlink poisoning
-      # don't apply to our app packaging workflow (electron-forge)
-      - dependency-name: tar
       # tmp vulnerabilities - no upstream fix available
       # These are false positives: symlink attacks don't apply as MetaLens doesn't
       # use tmp for untrusted input (only internal tempfiles for metadata operations)

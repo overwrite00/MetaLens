@@ -12,7 +12,7 @@ Requirements for running the pre-built MetaLens application and, separately, for
 | 📦 Use case | ✅ Requirement |
 |---|---|
 | **Run the compiled app** | Windows 10/11 (64-bit) or a Linux distro with glibc 2.34+ (Ubuntu 22.04+, Debian 12+, Fedora, RHEL 9/10) — nothing else |
-| **Build from source** | Python 3.13, Node.js 22.13+ (24 LTS recommended, used by CI), npm 10+ |
+| **Build from source** | Python 3.13, a supported Node.js version listed below, npm 10+ |
 
 ---
 
@@ -65,7 +65,7 @@ Only needed if you want to modify MetaLens or package it yourself.
 | 📦 Tool | ✅ Version | 📝 Notes |
 |---|---|---|
 | **Python** | 3.13 | Used to run/package the FastAPI sidecar |
-| **Node.js** | 22.13+ (24 LTS recommended, used by CI) | Runs Electron Forge and the Vite build (22.13 is the minimum required by Electron Forge 8) |
+| **Node.js** | 22.22.2+ on the 22 line, 24.15+ on the 24 line, or 26+ | Runs Electron Forge, node-gyp and the Vite build. CI uses Node.js 24 LTS. |
 | **npm** | 10+ | Installs both `electron/` and `frontend/` dependencies |
 
 See [Installation Guide → Build from Source](./INSTALLATION.md#-build-from-source) for exact steps.
@@ -93,5 +93,5 @@ See [Installation Guide → Build from Source](./INSTALLATION.md#-build-from-sou
 
 ---
 
-*Last updated: 2026-11-02*
+*Last updated: 2026-12-09*
 *← [README](../README.md) | [Installation →](./INSTALLATION.md)*
