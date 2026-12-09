@@ -18,8 +18,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) — 
   `minimatch`, `cross-spawn`, and `ws`. Building from source requires Node.js 22.22.2+
   on the 22 line, 24.15+ on the 24 line, or Node.js 26+.
 
-### Changed
-- Development version bumped to 0.5.1 after the 0.5.0 release.
+### Dependencies
+- Updated Electron to 45.5.0, FastAPI to 0.165.0, Uvicorn to 0.55.0, and pypdf to 7.2.0.
+- Updated Vite to 8.4.0, the React plugin to 6.3.0, Vitest to 5.1.2, jsdom to 31.0.1,
+  and Tailwind CSS to 4.3.5.
+- Updated HTTPX to 0.29.0 and pytest-asyncio to 1.5.0 for Python tests.
+
+### CI/CD
+- Updated CodeQL Action to 4.39.5 and GitHub Release Action to 3.0.4.
 
 ---
 
