@@ -18,7 +18,7 @@
     "@electron-forge/maker-deb": "^8.0.1",
     "@electron-forge/maker-rpm": "^8.0.1",
     "@electron-forge/maker-squirrel": "^8.0.1",
-    "@electron-forge/maker-zip": "^8.0.1",
+    "@electron-forge/maker-zip": "^8.1.2",
     "electron": "^45.5.0"
   },
   "overrides": {
